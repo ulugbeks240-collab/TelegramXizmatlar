@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Xizmatlar - Professional Telegram Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0088cc 0%, #005f8f 100%);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 136, 204, 0.2);
+        }
+        
+        .telegram-blue {
+            color: #0088cc;
+        }
+        
+        .telegram-bg {
+            background-color: #0088cc;
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+        }
+        
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <i class="fab fa-telegram text-3xl telegram-blue"></i>
+                    <span class="text-xl font-bold text-gray-800">Telegram Xizmatlar</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-blue-500 transition">Bosh sahifa</a>
+                    <a href="#services" class="text-gray-600 hover:text-blue-500 transition">Xizmatlar</a>
+                    <a href="#about" class="text-gray-600 hover:text-blue-500 transition">Biz haqimizda</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-500 transition">Aloqa</a>
+                </div>
+                <button onclick="openAdminLogin()" class="bg-gray-800 text-white px-4 py-2 rounded-full hover:bg-gray-700 transition font-medium">
+                    <i class="fas fa-cog"></i> Admin
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                        Professional Telegram Xizmatlari
+                    </h1>
+                    <p class="text-xl text-blue-100 mb-8">
+                        Biz sizga Telegram botlar, kanallar va guruhlar uchun to'liq xizmatlar taklif etamiz. Biznesingizni o'sishiga yordam bering!
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#services" class="bg-white text-blue-500 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                            Xizmatlarni ko'rish
+                        </a>
+                        <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-500 transition">
+                            Biz bilan bog'lanish
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <div class="w-64 h-64 bg-white/20 rounded-full absolute pulse-ring"></div>
+                        <i class="fab fa-telegram text-9xl text-white floating relative z-10"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Bizning Xizmatlarimiz</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Biz sizga eng yaxshi Telegram va Instagram xizmatlarini taklif etamiz
+                </p>
+            </div>
+            
+            <div id="servicesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Services will be loaded dynamically from localStorage -->
+                <!-- Button 1: Telegram Yulduz -->
+                <div class="bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Telegram Yulduz</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>50 ta</span>
+                            <span class="font-bold">15,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>100 ta</span>
+                            <span class="font-bold">25,000 so'm</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 2: Telegram Premium -->
+                <div class="bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-crown text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Telegram Premium</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1 oylik</span>
+                            <span class="font-bold">55,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>3 oylik</span>
+                            <span class="font-bold">190,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>6 oylik</span>
+                            <span class="font-bold">350,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>12 oylik</span>
+                            <span class="font-bold">490,000 so'm</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 3: Telegram Nakrutka -->
+                <div class="bg-gradient-to-br from-green-500 to-green-600 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-users text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Telegram Nakrutka</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 ta obunachi</span>
+                            <span class="font-bold">20,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>5,000 ta obunachi</span>
+                            <span class="font-bold">100,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 ta obunachi</span>
+                            <span class="font-bold">200,000 so'm</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 4: Telegram Premium Obunachi -->
+                <div class="bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-gem text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Telegram Premium Obunachi</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 ta obunachi</span>
+                            <span class="font-bold">150,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>5,000 ta obunachi</span>
+                            <span class="font-bold">500,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 ta obunachi</span>
+                            <span class="font-bold">1,000,000 so'm</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 5: Telegram O'zbek Obunachi -->
+                <div class="bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-flag text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Telegram O'zbek Obunachi</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 ta obunachi</span>
+                            <span class="font-bold">50,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>5,000 ta obunachi</span>
+                            <span class="font-bold">200,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 ta obunachi</span>
+                            <span class="font-bold">400,000 so'm</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 6: Instagram Nakrutka -->
+                <div class="bg-gradient-to-br from-pink-500 to-pink-600 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fab fa-instagram text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Instagram Nakrutka</h3>
+                    </div>
+                    <div class="space-y-2 text-white text-sm">
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 ta obunachi</span>
+                            <span class="font-bold">20,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>5,000 ta obunachi</span>
+                            <span class="font-bold">100,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 ta obunachi</span>
+                            <span class="font-bold">200,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 ta like</span>
+                            <span class="font-bold">10,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>5,000 ta like</span>
+                            <span class="font-bold">40,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 ta like</span>
+                            <span class="font-bold">70,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000 video ko'rish</span>
+                            <span class="font-bold">500 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>10,000 video ko'rish</span>
+                            <span class="font-bold">5,000 so'm</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>1,000,000 video ko'rish</span>
+                            <span class="font-bold">50,000 so'm (skidka)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Button 7: Eslatma -->
+                <div class="md:col-span-2 lg:col-span-3 bg-gradient-to-br from-gray-700 to-gray-800 rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-info-circle text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">Eslatma</h3>
+                    </div>
+                    <div class="space-y-3 text-white">
+                        <div class="flex items-start bg-white/20 rounded-lg px-4 py-3">
+                            <span class="font-bold mr-2">1.</span>
+                            <span>Telegram premium 1 oylik akkauntga kirib olib beriladi</span>
+                        </div>
+                        <div class="flex items-start bg-white/20 rounded-lg px-4 py-3">
+                            <span class="font-bold mr-2">2.</span>
+                            <span>Telegram premium obunachi sizni kanalingizni globalga yani qidiruv tizimidan yuqoriga olib chiqadi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Biz Haqimizda</h2>
+                    <p class="text-gray-600 mb-6">
+                        Biz - Telegram platformasi bo'yicha tajribali mutaxassislar jamoasi. 5 yildan ortiq vaqt davomida biz minglab mijozlarga yordam berdik.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Bizning maqsadimiz - biznesingizni Telegram orqali rivojlantirishga yordam berish. Eng zamonaviy texnologiyalar va individual yondashuv bilan ishlaymiz.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold telegram-blue mb-2">500+</div>
+                            <div class="text-gray-600">Bajarilgan loyihalar</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold telegram-blue mb-2">1000+</div>
+                            <div class="text-gray-600">Qoniqarli mijozlar</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold telegram-blue mb-2">5+</div>
+                            <div class="text-gray-600">Yillik tajriba</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold telegram-blue mb-2">24/7</div>
+                            <div class="text-gray-600">Qo'llab-quvvatlash</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Nima uchun bizni tanlaysiz?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Professional va tajribali jamoa</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Individual yondashuv har bir mijozga</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Zamonaviy texnologiyalar va usullar</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Oqibotga yo'naltirilgan ishlash</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Hamyonbop narxlar</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Biz Bilan Bog'lanish</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Savollaringiz bormi? Biz bilan bog'laning, sizga yordam beramiz
+                </p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 telegram-bg rounded-full flex items-center justify-center">
+                            <i class="fab fa-telegram text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Telegram</h4>
+                            <p id="contactTelegramDisplay" class="text-gray-600">@your_telegram</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 telegram-bg rounded-full flex items-center justify-center">
+                            <i class="fas fa-phone text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Telefon</h4>
+                            <p id="contactPhoneDisplay" class="text-gray-600">+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 telegram-bg rounded-full flex items-center justify-center">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Email</h4>
+                            <p id="contactEmailDisplay" class="text-gray-600">info@telegramxizmatlar.uz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 telegram-bg rounded-full flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Manzil</h4>
+                            <p id="contactAddressDisplay" class="text-gray-600">Toshkent, O'zbekiston</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6">
+                        <h4 class="font-semibold text-gray-800 mb-4">Ijtimoiy tarmoqlar</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 telegram-bg rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 telegram-bg rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 telegram-bg rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 telegram-bg rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fab fa-telegram text-2xl"></i>
+                        <span class="text-xl font-bold">Telegram Xizmatlar</span>
+                    </div>
+                    <p class="text-blue-100">
+                        Professional Telegram xizmatlari bilan biznesingizni o'stirishga yordam beramiz.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Tezkor havolalar</h4>
+                    <ul class="space-y-2 text-blue-100">
+                        <li><a href="#home" class="hover:text-white transition">Bosh sahifa</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Xizmatlar</a></li>
+                        <li><a href="#about" class="hover:text-white transition">Biz haqimizda</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Aloqa</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Aloqa</h4>
+                    <ul class="space-y-2 text-blue-100">
+                        <li><i class="fas fa-phone mr-2"></i><span id="footerPhone">+998 90 123 45 67</span></li>
+                        <li><i class="fas fa-envelope mr-2"></i><span id="footerEmail">info@telegramxizmatlar.uz</span></li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i><span id="footerAddress">Toshkent, O'zbekiston</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-400 mt-8 pt-8 text-center text-blue-100">
+                <p>&copy; 2026 Telegram Xizmatlar. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div id="adminLoginModal" class="fixed inset-0 bg-black/50 z-[100] hidden items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Admin Paneliga Kirish</h2>
+            <input type="password" id="adminCode" placeholder="Admin kodini kiriting" 
+                   class="w-full px-4 py-3 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <div class="flex gap-4">
+                <button onclick="closeAdminLogin()" class="flex-1 px-4 py-3 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition">
+                    Bekor qilish
+                </button>
+                <button onclick="verifyAdminCode()" class="flex-1 px-4 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">
+                    Kirish
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminPanelModal" class="fixed inset-0 bg-black/50 z-[100] hidden items-center justify-center overflow-y-auto">
+        <div class="bg-white rounded-2xl p-8 max-w-4xl w-full mx-4 my-8 shadow-2xl">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Admin Panel</h2>
+                <button onclick="closeAdminPanel()" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Admin Tabs -->
+            <div class="flex border-b mb-6">
+                <button onclick="showAdminTab('services')" class="admin-tab px-4 py-2 border-b-2 border-blue-500 text-blue-500 font-medium" data-tab="services">
+                    Xizmatlar
+                </button>
+                <button onclick="showAdminTab('discounts')" class="admin-tab px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-gray-700" data-tab="discounts">
+                    Chegirmalar
+                </button>
+                <button onclick="showAdminTab('about')" class="admin-tab px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-gray-700" data-tab="about">
+                    Biz Haqimizda
+                </button>
+                <button onclick="showAdminTab('contact')" class="admin-tab px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-gray-700" data-tab="contact">
+                    Aloqa
+                </button>
+            </div>
+            
+            <!-- Services Tab -->
+            <div id="servicesTab" class="admin-tab-content">
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold mb-4">Yangi Xizmat Qo'shish</h3>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <input type="text" id="newServiceName" placeholder="Xizmat nomi" 
+                               class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <div>
+                            <input type="hidden" id="newServiceIcon" value="">
+                            <div id="selectedIconDisplay" class="w-full px-4 py-2 border border-gray-300 rounded-lg bg-white min-h-[42px] flex items-center text-gray-500">
+                                <span class="text-gray-400">Iconni tanlang</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Iconni tanlang</label>
+                        <div id="iconSelector" class="grid grid-cols-8 gap-2 max-h-48 overflow-y-auto p-2 border border-gray-200 rounded-lg bg-gray-50">
+                            <!-- Icons will be loaded here -->
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Rangni tanlang</label>
+                        <div class="grid grid-cols-4 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-yellow-400 to-yellow-500" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-500 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-blue-500 to-blue-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-blue-500 to-blue-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-green-500 to-green-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-green-500 to-green-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-purple-500 to-purple-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-purple-500 to-purple-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-teal-500 to-teal-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-teal-500 to-teal-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-pink-500 to-pink-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-pink-500 to-pink-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-red-500 to-red-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-red-500 to-red-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="serviceGradient" value="from-indigo-500 to-indigo-600" class="hidden peer">
+                                <div class="h-12 rounded-lg bg-gradient-to-br from-indigo-500 to-indigo-600 peer-checked:ring-4 peer-checked:ring-blue-500 transition"></div>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <input type="text" id="newServicePrice" placeholder="Narx (masalan: 15,000 so'm)" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="mb-4">
+                        <input type="text" id="newServiceQuantity" placeholder="Miqdor (masalan: 50 ta)" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <button onclick="addService()" class="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">
+                        Qo'shish
+                    </button>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Mavjud Xizmatlar</h3>
+                    <div id="servicesList" class="space-y-3">
+                        <!-- Services will be loaded here -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Discounts Tab -->
+            <div id="discountsTab" class="admin-tab-content hidden">
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold mb-4">Yangi Chegirma Qo'shish</h3>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <input type="text" id="newDiscountService" placeholder="Xizmat nomi" 
+                               class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <input type="text" id="newDiscountPercent" placeholder="Chegirma foizi (masalan: 20%)" 
+                               class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <button onclick="addDiscount()" class="px-6 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                        Qo'shish
+                    </button>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Mavjud Chegirmalar</h3>
+                    <div id="discountsList" class="space-y-3">
+                        <!-- Discounts will be loaded here -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- About Tab -->
+            <div id="aboutTab" class="admin-tab-content hidden">
+                <h3 class="text-lg font-semibold mb-4">Biz Haqimizda Bo'limini Tahrirlash</h3>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Sarlavha</label>
+                        <input type="text" id="aboutTitle" placeholder="Biz Haqimizda" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Birinchi paragraf</label>
+                        <textarea id="aboutParagraph1" rows="3" placeholder="Birinchi matn..." 
+                                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Ikkinchi paragraf</label>
+                        <textarea id="aboutParagraph2" rows="3" placeholder="Ikkinchi matn..." 
+                                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Loyihalar soni</label>
+                            <input type="text" id="aboutProjects" placeholder="500+" 
+                                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Mijozlar soni</label>
+                            <input type="text" id="aboutClients" placeholder="1000+" 
+                                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Tajriba</label>
+                            <input type="text" id="aboutExperience" placeholder="5+" 
+                                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Qo'llab-quvvatlash</label>
+                            <input type="text" id="aboutSupport" placeholder="24/7" 
+                                   class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                    </div>
+                    <button onclick="saveAboutSection()" class="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">
+                        Saqlash
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Contact Tab -->
+            <div id="contactTab" class="admin-tab-content hidden">
+                <h3 class="text-lg font-semibold mb-4">Aloqa Bo'limini Tahrirlash</h3>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Telegram</label>
+                        <input type="text" id="contactTelegram" placeholder="@your_telegram" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Telefon</label>
+                        <input type="text" id="contactPhone" placeholder="+998 90 123 45 67" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                        <input type="text" id="contactEmail" placeholder="info@telegramxizmatlar.uz" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Manzil</label>
+                        <input type="text" id="contactAddress" placeholder="Toshkent, O'zbekiston" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <button onclick="saveContactSection()" class="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">
+                        Saqlash
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Admin Panel Functions
+        let isAdminLoggedIn = false;
+        let selectedIcon = '';
+
+        // Icon list for selector
+        const availableIcons = [
+            'fa-star', 'fa-crown', 'fa-users', 'fa-gem', 'fa-flag', 'fa-heart', 'fa-bolt', 'fa-fire',
+            'fa-rocket', 'fa-bell', 'fa-book', 'fa-camera', 'fa-car', 'fa-clock', 'fa-cloud', 'fa-coffee',
+            'fa-cog', 'fa-dollar-sign', 'fa-envelope', 'fa-eye', 'fa-file', 'fa-film', 'fa-gamepad', 'fa-gift',
+            'fa-globe', 'fa-headphones', 'fa-home', 'fa-image', 'fa-key', 'fa-lightbulb', 'fa-link', 'fa-lock',
+            'fa-map-marker-alt', 'fa-microphone', 'fa-music', 'fa-pen', 'fa-phone', 'fa-plane', 'fa-plug', 'fa-print',
+            'fa-puzzle-piece', 'fa-qrcode', 'fa-search', 'fa-shield-alt', 'fa-shopping-cart', 'fa-signal', 'fa-smile', 'fa-sun',
+            'fa-tag', 'fa-thumbs-up', 'fa-ticket-alt', 'fa-tools', 'fa-truck', 'fa-tv', 'fa-umbrella', 'fa-video',
+            'fa-wifi', 'fa-wrench', 'fa-youtube', 'fab fa-telegram', 'fab fa-instagram', 'fab fa-facebook', 'fab fa-twitter',
+            'fab fa-whatsapp', 'fab fa-tiktok', 'fab fa-snapchat', 'fab fa-linkedin', 'fab fa-github', 'fab fa-discord'
+        ];
+
+        // Load icon selector
+        function loadIconSelector() {
+            const iconSelector = document.getElementById('iconSelector');
+            if (!iconSelector) return;
+            iconSelector.innerHTML = '';
+            
+            availableIcons.forEach(icon => {
+                const iconDiv = document.createElement('div');
+                iconDiv.className = 'w-10 h-10 flex items-center justify-center rounded-lg cursor-pointer hover:bg-blue-100 transition border border-gray-200 hover:border-blue-500';
+                iconDiv.innerHTML = `<i class="${icon} text-gray-600"></i>`;
+                iconDiv.onclick = () => selectIcon(icon);
+                iconSelector.appendChild(iconDiv);
+            });
+        }
+
+        // Select icon
+        function selectIcon(icon) {
+            selectedIcon = icon;
+            document.getElementById('newServiceIcon').value = icon;
+            
+            const display = document.getElementById('selectedIconDisplay');
+            if (display) {
+                display.innerHTML = `<i class="${icon} text-2xl text-blue-500"></i>`;
+            }
+            
+            // Highlight selected icon
+            document.querySelectorAll('#iconSelector > div').forEach(div => {
+                div.classList.remove('bg-blue-500', 'border-blue-500');
+                div.classList.add('hover:bg-blue-100');
+                div.querySelector('i').classList.remove('text-white');
+                div.querySelector('i').classList.add('text-gray-600');
+            });
+            
+            event.currentTarget.classList.add('bg-blue-500', 'border-blue-500');
+            event.currentTarget.classList.remove('hover:bg-blue-100');
+            event.currentTarget.querySelector('i').classList.remove('text-gray-600');
+            event.currentTarget.querySelector('i').classList.add('text-white');
+        }
+
+        // Load services to main grid
+        function loadServicesToMainGrid() {
+            const services = JSON.parse(localStorage.getItem('services') || '[]');
+            const servicesGrid = document.getElementById('servicesGrid');
+            if (!servicesGrid) return;
+            
+            servicesGrid.innerHTML = '';
+            
+            services.forEach(service => {
+                const serviceCard = document.createElement('div');
+                serviceCard.className = `bg-gradient-to-br ${service.gradient} rounded-2xl p-6 card-hover transition-all duration-300 shadow-lg`;
+                
+                let pricesHtml = '';
+                service.prices.forEach(price => {
+                    pricesHtml += `
+                        <div class="flex justify-between items-center bg-white/20 rounded-lg px-4 py-2">
+                            <span>${price.quantity}</span>
+                            <span class="font-bold">${price.price}</span>
+                        </div>
+                    `;
+                });
+                
+                serviceCard.innerHTML = `
+                    <div class="flex items-center mb-4">
+                        <i class="${service.icon} text-3xl text-white mr-3"></i>
+                        <h3 class="text-xl font-bold text-white">${service.name}</h3>
+                    </div>
+                    <div class="space-y-2 text-white">
+                        ${pricesHtml}
+                    </div>
+                `;
+                
+                servicesGrid.appendChild(serviceCard);
+            });
+        }
+
+        // Initialize data from localStorage
+        function initializeData() {
+            try {
+                JSON.parse(localStorage.getItem('services'));
+            } catch (e) {
+                localStorage.removeItem('services');
+            }
+            if (!localStorage.getItem('services')) {
+                const defaultServices = [
+                    { id: 1, name: 'Telegram Yulduz', icon: 'fa-star', gradient: 'from-yellow-400 to-yellow-500', prices: [{ quantity: '50 ta', price: '15,000 so\'m' }, { quantity: '100 ta', price: '25,000 so\'m' }] },
+                    { id: 2, name: 'Telegram Premium', icon: 'fa-crown', gradient: 'from-blue-500 to-blue-600', prices: [{ quantity: '1 oylik', price: '55,000 so\'m' }, { quantity: '3 oylik', price: '190,000 so\'m' }, { quantity: '6 oylik', price: '350,000 so\'m' }, { quantity: '12 oylik', price: '490,000 so\'m' }] },
+                    { id: 3, name: 'Telegram Nakrutka', icon: 'fa-users', gradient: 'from-green-500 to-green-600', prices: [{ quantity: '1,000 ta obunachi', price: '20,000 so\'m' }, { quantity: '5,000 ta obunachi', price: '100,000 so\'m' }, { quantity: '10,000 ta obunachi', price: '200,000 so\'m' }] },
+                    { id: 4, name: 'Telegram Premium Obunachi', icon: 'fa-gem', gradient: 'from-purple-500 to-purple-600', prices: [{ quantity: '1,000 ta obunachi', price: '150,000 so\'m' }, { quantity: '5,000 ta obunachi', price: '500,000 so\'m' }, { quantity: '10,000 ta obunachi', price: '1,000,000 so\'m' }] },
+                    { id: 5, name: 'Telegram O\'zbek Obunachi', icon: 'fa-flag', gradient: 'from-teal-500 to-teal-600', prices: [{ quantity: '1,000 ta obunachi', price: '50,000 so\'m' }, { quantity: '5,000 ta obunachi', price: '200,000 so\'m' }, { quantity: '10,000 ta obunachi', price: '400,000 so\'m' }] },
+                    { id: 6, name: 'Instagram Nakrutka', icon: 'fab fa-instagram', gradient: 'from-pink-500 to-pink-600', prices: [{ quantity: '1,000 ta obunachi', price: '20,000 so\'m' }, { quantity: '5,000 ta obunachi', price: '100,000 so\'m' }, { quantity: '10,000 ta obunachi', price: '200,000 so\'m' }, { quantity: '1,000 ta like', price: '10,000 so\'m' }, { quantity: '5,000 ta like', price: '40,000 so\'m' }, { quantity: '10,000 ta like', price: '70,000 so\'m' }, { quantity: '1,000 video ko\'rish', price: '500 so\'m' }, { quantity: '10,000 video ko\'rish', price: '5,000 so\'m' }, { quantity: '1,000,000 video ko\'rish', price: '50,000 so\'m (skidka)' }] }
+                ];
+                localStorage.setItem('services', JSON.stringify(defaultServices));
+            }
+
+            try {
+                JSON.parse(localStorage.getItem('discounts'));
+            } catch (e) {
+                localStorage.removeItem('discounts');
+            }
+            if (!localStorage.getItem('discounts')) {
+                localStorage.setItem('discounts', JSON.stringify([]));
+            }
+
+            try {
+                JSON.parse(localStorage.getItem('aboutData'));
+            } catch (e) {
+                localStorage.removeItem('aboutData');
+            }
+            if (!localStorage.getItem('aboutData')) {
+                localStorage.setItem('aboutData', JSON.stringify({
+                    title: 'Biz Haqimizda',
+                    paragraph1: 'Biz - Telegram platformasi bo\'yicha tajribali mutaxassislar jamoasi. 5 yildan ortiq vaqt davomida biz minglab mijozlarga yordam berdik.',
+                    paragraph2: 'Bizning maqsadimiz - biznesingizni Telegram orqali rivojlantirishga yordam berish. Eng zamonaviy texnologiyalar va individual yondashuv bilan ishlaymiz.',
+                    projects: '500+',
+                    clients: '1000+',
+                    experience: '5+',
+                    support: '24/7'
+                }));
+            }
+
+            try {
+                JSON.parse(localStorage.getItem('contactData'));
+            } catch (e) {
+                localStorage.removeItem('contactData');
+            }
+            if (!localStorage.getItem('contactData')) {
+                localStorage.setItem('contactData', JSON.stringify({
+                    telegram: '@your_telegram',
+                    phone: '+998 90 123 45 67',
+                    email: 'info@telegramxizmatlar.uz',
+                    address: 'Toshkent, O\'zbekiston'
+                }));
+            }
+        }
+
+        // Admin Login Functions
+        function openAdminLogin() {
+            document.getElementById('adminLoginModal').classList.remove('hidden');
+            document.getElementById('adminLoginModal').classList.add('flex');
+        }
+
+        function closeAdminLogin() {
+            document.getElementById('adminLoginModal').classList.add('hidden');
+            document.getElementById('adminLoginModal').classList.remove('flex');
+            document.getElementById('adminCode').value = '';
+        }
+
+        function verifyAdminCode() {
+            const code = document.getElementById('adminCode').value;
+            if (code === 'ayanakoji') {
+                isAdminLoggedIn = true;
+                closeAdminLogin();
+                openAdminPanel();
+            } else {
+                alert('Noto\'g\'ri kod! Qaytadan urinib ko\'ring.');
+            }
+        }
+
+        // Admin Panel Functions
+        function openAdminPanel() {
+            document.getElementById('adminPanelModal').classList.remove('hidden');
+            document.getElementById('adminPanelModal').classList.add('flex');
+            loadServices();
+            loadDiscounts();
+            loadAboutData();
+            loadContactData();
+            loadIconSelector();
+        }
+
+        function closeAdminPanel() {
+            document.getElementById('adminPanelModal').classList.add('hidden');
+            document.getElementById('adminPanelModal').classList.remove('flex');
+        }
+
+        function showAdminTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.admin-tab-content').forEach(tab => {
+                tab.classList.add('hidden');
+            });
+            
+            // Remove active state from all tab buttons
+            document.querySelectorAll('.admin-tab').forEach(btn => {
+                btn.classList.remove('border-blue-500', 'text-blue-500');
+                btn.classList.add('border-transparent', 'text-gray-500');
+            });
+            
+            // Show selected tab
+            document.getElementById(tabName + 'Tab').classList.remove('hidden');
+            
+            // Add active state to selected tab button
+            document.querySelector(`[data-tab="${tabName}"]`).classList.remove('border-transparent', 'text-gray-500');
+            document.querySelector(`[data-tab="${tabName}"]`).classList.add('border-blue-500', 'text-blue-500');
+        }
+
+        // Service Management
+        function loadServices() {
+            const services = JSON.parse(localStorage.getItem('services') || '[]');
+            const servicesList = document.getElementById('servicesList');
+            servicesList.innerHTML = '';
+            
+            services.forEach(service => {
+                const serviceDiv = document.createElement('div');
+                serviceDiv.className = 'bg-gray-50 rounded-lg p-4';
+                serviceDiv.innerHTML = `
+                    <div class="flex justify-between items-center mb-2">
+                        <h4 class="font-semibold">${service.name}</h4>
+                        <div class="flex gap-2">
+                            <button onclick="editService(${service.id})" class="text-blue-500 hover:text-blue-700">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button onclick="deleteService(${service.id})" class="text-red-500 hover:text-red-700">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-sm text-gray-600">
+                        ${service.prices.map(p => `${p.quantity} - ${p.price}`).join(', ')}
+                    </div>
+                `;
+                servicesList.appendChild(serviceDiv);
+            });
+        }
+
+        function addService() {
+            const name = document.getElementById('newServiceName').value;
+            const icon = document.getElementById('newServiceIcon').value;
+            const gradientInput = document.querySelector('input[name="serviceGradient"]:checked');
+            const gradient = gradientInput ? gradientInput.value : 'from-blue-500 to-blue-600';
+            const price = document.getElementById('newServicePrice').value;
+            const quantity = document.getElementById('newServiceQuantity').value;
+            
+            if (!name || !icon || !price || !quantity) {
+                alert('Barcha maydonlarni to\'ldiring!');
+                return;
+            }
+            
+            const services = JSON.parse(localStorage.getItem('services') || '[]');
+            const newService = {
+                id: Date.now(),
+                name: name,
+                icon: icon,
+                gradient: gradient,
+                prices: [{ quantity: quantity, price: price }]
+            };
+            
+            services.push(newService);
+            localStorage.setItem('services', JSON.stringify(services));
+            
+            // Clear inputs
+            document.getElementById('newServiceName').value = '';
+            document.getElementById('newServiceIcon').value = '';
+            document.getElementById('newServicePrice').value = '';
+            document.getElementById('newServiceQuantity').value = '';
+            
+            // Reset icon display
+            const display = document.getElementById('selectedIconDisplay');
+            if (display) {
+                display.innerHTML = '<span class="text-gray-400">Iconni tanlang</span>';
+            }
+            
+            // Reset color selection
+            document.querySelectorAll('input[name="serviceGradient"]').forEach(radio => {
+                radio.checked = false;
+            });
+            
+            loadServices();
+            loadServicesToMainGrid();
+            alert('Xizmat qo\'shildi!');
+        }
+
+        function deleteService(id) {
+            if (confirm('Bu xizmatni o\'chirmoqchimisiz?')) {
+                let services = JSON.parse(localStorage.getItem('services') || '[]');
+                services = services.filter(s => s.id !== id);
+                localStorage.setItem('services', JSON.stringify(services));
+                loadServices();
+                loadServicesToMainGrid();
+            }
+        }
+
+        function editService(id) {
+            const services = JSON.parse(localStorage.getItem('services') || '[]');
+            const service = services.find(s => s.id === id);
+            
+            if (service) {
+                const newPrice = prompt('Yangi narxni kiriting (masalan: 20,000 so\'m):');
+                const newQuantity = prompt('Yangi miqdorni kiriting (masalan: 50 ta):');
+                
+                if (newPrice && newQuantity) {
+                    service.prices.push({ quantity: newQuantity, price: newPrice });
+                    localStorage.setItem('services', JSON.stringify(services));
+                    loadServices();
+                    alert('Xizmat yangilandi!');
+                }
+            }
+        }
+
+        // Discount Management
+        function loadDiscounts() {
+            const discounts = JSON.parse(localStorage.getItem('discounts') || '[]');
+            const discountsList = document.getElementById('discountsList');
+            discountsList.innerHTML = '';
+            
+            if (discounts.length === 0) {
+                discountsList.innerHTML = '<p class="text-gray-500">Chegirmalar yo\'q</p>';
+                return;
+            }
+            
+            discounts.forEach((discount, index) => {
+                const discountDiv = document.createElement('div');
+                discountDiv.className = 'bg-gray-50 rounded-lg p-4 flex justify-between items-center';
+                discountDiv.innerHTML = `
+                    <div>
+                        <h4 class="font-semibold">${discount.service}</h4>
+                        <p class="text-sm text-gray-600">${discount.percent}</p>
+                    </div>
+                    <button onclick="deleteDiscount(${index})" class="text-red-500 hover:text-red-700">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                `;
+                discountsList.appendChild(discountDiv);
+            });
+        }
+
+        function addDiscount() {
+            const service = document.getElementById('newDiscountService').value;
+            const percent = document.getElementById('newDiscountPercent').value;
+            
+            if (!service || !percent) {
+                alert('Barcha maydonlarni to\'ldiring!');
+                return;
+            }
+            
+            const discounts = JSON.parse(localStorage.getItem('discounts') || '[]');
+            discounts.push({ service: service, percent: percent });
+            localStorage.setItem('discounts', JSON.stringify(discounts));
+            
+            document.getElementById('newDiscountService').value = '';
+            document.getElementById('newDiscountPercent').value = '';
+            
+            loadDiscounts();
+            alert('Chegirma qo\'shildi!');
+        }
+
+        function deleteDiscount(index) {
+            if (confirm('Bu chegirmani o\'chirmoqchimisiz?')) {
+                let discounts = JSON.parse(localStorage.getItem('discounts') || '[]');
+                discounts.splice(index, 1);
+                localStorage.setItem('discounts', JSON.stringify(discounts));
+                loadDiscounts();
+            }
+        }
+
+        // About Section Management
+        function loadAboutData() {
+            const aboutData = JSON.parse(localStorage.getItem('aboutData') || '{}');
+            document.getElementById('aboutTitle').value = aboutData.title || '';
+            document.getElementById('aboutParagraph1').value = aboutData.paragraph1 || '';
+            document.getElementById('aboutParagraph2').value = aboutData.paragraph2 || '';
+            document.getElementById('aboutProjects').value = aboutData.projects || '';
+            document.getElementById('aboutClients').value = aboutData.clients || '';
+            document.getElementById('aboutExperience').value = aboutData.experience || '';
+            document.getElementById('aboutSupport').value = aboutData.support || '';
+        }
+
+        function saveAboutSection() {
+            const aboutData = {
+                title: document.getElementById('aboutTitle').value,
+                paragraph1: document.getElementById('aboutParagraph1').value,
+                paragraph2: document.getElementById('aboutParagraph2').value,
+                projects: document.getElementById('aboutProjects').value,
+                clients: document.getElementById('aboutClients').value,
+                experience: document.getElementById('aboutExperience').value,
+                support: document.getElementById('aboutSupport').value
+            };
+            
+            localStorage.setItem('aboutData', JSON.stringify(aboutData));
+            updateAboutSection();
+            alert('Biz haqimizda bo\'limi saqlandi!');
+        }
+
+        function updateAboutSection() {
+            const aboutData = JSON.parse(localStorage.getItem('aboutData') || '{}');
+            document.querySelector('#about h2').textContent = aboutData.title || 'Biz Haqimizda';
+            document.querySelector('#about p:nth-of-type(1)').textContent = aboutData.paragraph1 || '';
+            document.querySelector('#about p:nth-of-type(2)').textContent = aboutData.paragraph2 || '';
+            
+            const stats = document.querySelectorAll('#about .text-4xl');
+            stats[0].textContent = aboutData.projects || '500+';
+            stats[1].textContent = aboutData.clients || '1000+';
+            stats[2].textContent = aboutData.experience || '5+';
+            stats[3].textContent = aboutData.support || '24/7';
+        }
+
+        // Contact Section Management
+        function loadContactData() {
+            const contactData = JSON.parse(localStorage.getItem('contactData') || '{}');
+            document.getElementById('contactTelegram').value = contactData.telegram || '';
+            document.getElementById('contactPhone').value = contactData.phone || '';
+            document.getElementById('contactEmail').value = contactData.email || '';
+            document.getElementById('contactAddress').value = contactData.address || '';
+        }
+
+        function saveContactSection() {
+            const contactData = {
+                telegram: document.getElementById('contactTelegram').value,
+                phone: document.getElementById('contactPhone').value,
+                email: document.getElementById('contactEmail').value,
+                address: document.getElementById('contactAddress').value
+            };
+            
+            localStorage.setItem('contactData', JSON.stringify(contactData));
+            updateContactSection();
+            alert('Aloqa bo\'limi saqlandi!');
+        }
+
+        function updateContactSection() {
+            const contactData = JSON.parse(localStorage.getItem('contactData') || '{}');
+            document.getElementById('contactTelegramDisplay').textContent = contactData.telegram || '@your_telegram';
+            document.getElementById('contactPhoneDisplay').textContent = contactData.phone || '+998 90 123 45 67';
+            document.getElementById('contactEmailDisplay').textContent = contactData.email || 'info@telegramxizmatlar.uz';
+            document.getElementById('contactAddressDisplay').textContent = contactData.address || 'Toshkent, O\'zbekiston';
+            
+            // Update footer as well
+            document.getElementById('footerPhone').textContent = contactData.phone || '+998 90 123 45 67';
+            document.getElementById('footerEmail').textContent = contactData.email || 'info@telegramxizmatlar.uz';
+            document.getElementById('footerAddress').textContent = contactData.address || 'Toshkent, O\'zbekiston';
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeData();
+            loadServicesToMainGrid();
+            
+            // Load saved data if exists
+            if (localStorage.getItem('aboutData')) {
+                updateAboutSection();
+            }
+            if (localStorage.getItem('contactData')) {
+                updateContactSection();
+            }
+        });
+    </script>
+</body>
+</html>
